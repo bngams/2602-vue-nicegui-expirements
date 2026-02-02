@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Node.js
+node_modules/
+
+# Build output (keep dist/ for NiceGUI to use the built files)
+# dist/ is NOT ignored because NiceGUI needs it
